@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "财务管理系统招投标商机雷达"
+display_name_en: "Financial Management System Tender Opportunity Radar"
+short_description: "财务管理系统招中标首页快查，核验核算报表、报账预算与接口对接"
+description: "查询财务管理系统与平台的新建、升级改造、信创适配、运维、集成实施与模块采购，以及总账核算与账务处理、财务报表与合并报表、全面预算与资金管理、报账费控与财务共享、业财一体化、固定资产与电子会计档案、成本与往来管理、第三方接口对接、数据迁移及相关中标线索。默认全国近30天第1页，按需核验建设性质与系统范围、科目体系与核算口径、报表与合并规则、预算与资金、报账票据与审批、组织权限与单点登录、接口与数据迁移、等保密评与信创适配、实施周期验收、供应商资质业绩及价格构成；区分系统新建、升级改造、运维、集成实施、模块采购与采购意向，不把工会财务信息管理系统开发、造船成本核算系统维护、财税审计与税务招采宽口径、电子发票平台、智能税务管理系统、审计与资产评估服务、OA协同办公与ERP或HR整体、财务咨询代理记账及办公设备默认归入。分析默认近6个月并披露样本边界，不把关键词命中当确定可投商机。"
+default_prompt: "使用 $financial-management-system-tender-opportunity-radar 查询财务管理系统招投标商机，默认全国近30天第1页，按需核验核算报表、报账预算与接口对接。"
+examples_zh:
+- "查询浙江近30天财务管理系统招投标商机，先展示第1页，按新建、升级改造、运维与核算报账模块分类。"
+- "核验我提供的财务管理系统采购公告，整理建设性质与系统范围、总账核算与科目体系、报表合并与预算资金、报账费控与银企直连、组织权限与接口对接、数据迁移、等保信创、实施周期验收与资质业绩。"
+- "分析财务管理系统招中标情况，未指定时间时默认近6个月，区分新建、升级改造、运维、集成实施与模块采购，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find financial management system tender opportunities in Zhejiang from the past 30 days, starting with page one and grouping new builds, upgrades, operations and accounting or reimbursement modules."
+- "Check my financial management system procurement notice for build type, system scope, general ledger and chart of accounts, consolidation and budgeting, reimbursement and bank connectivity, permissions, APIs, data migration, compliance, schedule, acceptance and supplier qualifications."
+- "Analyze financial management system tenders and awards, defaulting to the past six calendar months when unspecified, separating new builds, upgrades, operations, integration and module purchases while disclosing sample and amount-comparability limits."
+interface:
+  display_name: "财务管理系统招投标商机雷达"
+  short_description: "财务管理系统招中标首页快查，核验核算报表、报账预算与接口对接"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $financial-management-system-tender-opportunity-radar 查询财务管理系统招投标商机，默认全国近30天第1页，按需核验核算报表、报账预算与接口对接。"
